@@ -1,0 +1,141 @@
+@charset 'utf-8';
+@import url('webfonts.css');
+/* 리셋 */
+:root {
+  --primary-font: 'Jost', 'Pretendard Variable', sans-serif;
+  --secondary-font: 'Pretendard Variable', sans-serif;
+  --serif-font: 'Cormorant', 'Nanum Myeongjo', serif;
+  --primary-color: #9e0000;
+  --secondary-color: #3f0202;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+*:before, *:after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body { /* 배경색, 글자(크기, 색상, 글꼴, 줄간격) */
+  font-size: 16px;
+  font-family: var(--primary-font);
+  color: #000;
+  line-height: 1.5;
+  background-color: #fff;
+}
+ul, ol {
+  list-style-type: none;
+}
+a {
+  color: #000;
+  text-decoration: none;
+}
+img, video, iframe {
+  vertical-align: middle;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+input, select, textarea, button {
+  border: 0;
+  font-size: 1em;
+  background-color: transparent;
+  font-family: var(--primary-font);
+  color: #000;
+}
+
+/* 공용클래스 */
+.wrap {
+  max-width: 1900px;
+  padding: 0 16px;
+  margin: auto;
+}
+.blind {
+  position: absolute;
+  left: -9999em;
+}
+.clearfix:after {
+  /* 1. 가로 나열을 float을 이용해 하는 경우 부모의 높이가 '0'
+  :after를 생성해서 끄트머리에 배치  */
+  content: '';
+  display: block;
+  clear: both;
+  /* 2. float으로 가로 나열한 자식을 가지고 있는 부모 영역에
+  overflow: auto를 설계하면 높이 문제를 해결(일부 IE는 안 됨)
+  clearfix 필요 없음 */
+}
+.wh, .wh a {
+  color: #fff;
+}
+.bk, .bk a {
+  color: #000;
+}
+.primary, .primary a {
+  color: var(--primary-color);
+}
+
+/* 헤더 */
+#dolce-hd {
+  background-color: #000;
+}
+.hd-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.logo a {}
+.logo img {}
+#dolce-gnb {}
+.dolce-gnb {
+  display: flex;
+}
+.depth1 {}
+.depth1 > a {
+  display: flex;
+  align-items: center;
+  height: 100px;
+  padding: 0 40px;
+  font-size: 1.2em;
+  font-weight: 500;
+  background-color: #f00;
+}
+.depth2-wrap {
+  display: none;
+  position: absolute;
+  left: 0;
+  top: 100px;
+  width: 100%;
+  padding: 24px;
+  background-color: #222;
+}
+.depth2 {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  font-size: 1.5em;
+  font-weight: 200;
+}
+.depth2 li {}
+.depth2 a {}
+.util-menu {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.util-menu button {
+  color: #fff;
+}
+
+/* 푸터 */
